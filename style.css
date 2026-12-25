@@ -6,7 +6,7 @@
 }
 
 body {
-    font-family: 'IBM Plex Sans KR', sans-serif;
+    font-family: "Wanted Sans Variable", "Wanted Sans", -apple-system, BlinkMacSystemFont, system-ui, "Segoe UI", "Apple SD Gothic Neo", "Noto Sans KR", "Malgun Gothic", sans-serif;
     background-color: #ffffff;
     color: #000000;
     display: flex;
